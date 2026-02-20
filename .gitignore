@@ -1,0 +1,10 @@
+# 忽略其他文件和文件夹
+AI的「需求侧」.md
+education_thinking.png
+关于教育的想法.md
+工种划分.md
+存在论_备份/
+
+# 保留存在论/New/outline 文件夹
+# 以及 .gitignore
+!.gitignore
